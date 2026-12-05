@@ -1,7 +1,7 @@
 {% set name = "halide" %}
 {% set version = "22.1.0" %}
 {% set sha256 = "35b59f91be6189645abf33078b1954740a434d97aaeaeaf5f15d162d86b74f6e" %}
-{% set build = 0 %}
+{% set build = 1 %}
 {% set llvm_version = 22 %}
 
 package:
